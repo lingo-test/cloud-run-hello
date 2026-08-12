@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "projectType": "other",
+  "services": [
+    {
+      "name": "api",
+      "role": "backend",
+      "cwd": ".",
+      "port": 8000,
+      "startCommand": "sh -c 'PORT=8000 exec ./server'",
+      "preview": true
+    }
+  ],
+  "checkCommand": "go vet ./..."
+}

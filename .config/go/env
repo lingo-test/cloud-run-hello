@@ -1,0 +1,3 @@
+GOPROXY=https://mirrors.aliyun.com/goproxy/,direct
+GOMODCACHE=/home/project/.go/pkg/mod
+GOCACHE=/home/project/.go-cache

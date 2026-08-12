@@ -1,0 +1,6 @@
+./allocate.go
+./doc.go
+./timestamp.go
+./uri.go
+./uriref.go
+./value.go

@@ -1,0 +1,10 @@
+./binary_writer.go
+./doc.go
+./encoding.go
+./event_message.go
+./finish_message.go
+./message.go
+./structured_writer.go
+./to_event.go
+./transformer.go
+./write.go
