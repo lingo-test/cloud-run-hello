@@ -8,7 +8,7 @@
       "cwd": ".",
       "port": 8000,
       "preview": true,
-      "startCommand": "env PORT=8000 go run ."
+      "startCommand": "env PORT=8000 ./server"
     }
   ],
   "checkCommand": "go vet ./"
