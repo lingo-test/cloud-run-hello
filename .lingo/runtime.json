@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "projectType": "other",
+  "services": [
+    {
+      "name": "server",
+      "role": "backend",
+      "cwd": ".",
+      "port": 8000,
+      "preview": true,
+      "startCommand": "env PORT=8000 go run ."
+    }
+  ],
+  "checkCommand": "go vet ./"
+}
